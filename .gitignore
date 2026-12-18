@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Course material (not ours to redistribute)
+12_ml_26_27_Physics.pdf
+enunciado_p4_ml_26_27_physics_inspired_ml.pdf
